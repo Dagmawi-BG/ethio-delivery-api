@@ -1,2 +1,3 @@
-# Dev Log — Ethio Delivery API
+# Devlog
 
+- 2024-10-16: Write integration tests for auth routes
