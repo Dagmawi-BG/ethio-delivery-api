@@ -4,3 +4,4 @@
 - 2024-10-16: Dockerize API using Node-alpine base image
 - 2024-10-17: Implement shipment creation route and controller
 - 2024-10-25: Create request logger and performance timer middleware
+- 2024-11-05: Initialize Express server with initial routes
