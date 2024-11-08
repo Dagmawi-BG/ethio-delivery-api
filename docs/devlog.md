@@ -5,3 +5,4 @@
 - 2024-10-17: Implement shipment creation route and controller
 - 2024-10-25: Create request logger and performance timer middleware
 - 2024-11-05: Initialize Express server with initial routes
+- 2024-11-08: Create request logger and performance timer middleware
