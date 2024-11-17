@@ -6,3 +6,4 @@
 - 2024-10-25: Create request logger and performance timer middleware
 - 2024-11-05: Initialize Express server with initial routes
 - 2024-11-08: Create request logger and performance timer middleware
+- 2024-11-17: Write integration tests for auth routes
