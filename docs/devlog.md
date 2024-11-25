@@ -8,3 +8,4 @@
 - 2024-11-08: Create request logger and performance timer middleware
 - 2024-11-17: Write integration tests for auth routes
 - 2024-11-22: Fix JWT secret handling in config
+- 2024-11-25: Implement request rate-limiter middleware
