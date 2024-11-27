@@ -10,3 +10,4 @@
 - 2024-11-22: Fix JWT secret handling in config
 - 2024-11-25: Implement request rate-limiter middleware
 - 2024-11-26: Add validation middleware using express-validator
+- 2024-11-27: Implement shipment creation route and controller
