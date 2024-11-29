@@ -11,3 +11,4 @@
 - 2024-11-25: Implement request rate-limiter middleware
 - 2024-11-26: Add validation middleware using express-validator
 - 2024-11-27: Implement shipment creation route and controller
+- 2024-11-29: Create database connection utility and mock models
