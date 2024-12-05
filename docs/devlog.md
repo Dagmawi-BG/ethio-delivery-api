@@ -13,3 +13,4 @@
 - 2024-11-27: Implement shipment creation route and controller
 - 2024-11-29: Create database connection utility and mock models
 - 2024-12-03: Setup TypeScript Node project with tsconfig and package.json
+- 2024-12-05: Update API documentation endpoint with OpenAPI schema
