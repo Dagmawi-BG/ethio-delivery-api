@@ -16,3 +16,4 @@
 - 2024-12-05: Update API documentation endpoint with OpenAPI schema
 - 2024-12-11: Create database connection utility and mock models
 - 2024-12-12: Dockerize API using Node-alpine base image
+- 2024-12-19: Build user login and registration controller
