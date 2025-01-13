@@ -18,3 +18,4 @@
 - 2024-12-12: Dockerize API using Node-alpine base image
 - 2024-12-19: Build user login and registration controller
 - 2025-01-08: Dockerize API using Node-alpine base image
+- 2025-01-13: Setup TypeScript Node project with tsconfig and package.json
