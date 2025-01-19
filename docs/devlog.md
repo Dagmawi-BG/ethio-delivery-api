@@ -20,3 +20,4 @@
 - 2025-01-08: Dockerize API using Node-alpine base image
 - 2025-01-13: Setup TypeScript Node project with tsconfig and package.json
 - 2025-01-15: Build centralized error handling class and middleware
+- 2025-01-19: Create database connection utility and mock models
