@@ -22,3 +22,4 @@
 - 2025-01-15: Build centralized error handling class and middleware
 - 2025-01-19: Create database connection utility and mock models
 - 2025-01-19: Optimize database mock queries and indices
+- 2025-01-20: Resolve minor CORS credentials preflight issue
