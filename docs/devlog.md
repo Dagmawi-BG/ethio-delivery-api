@@ -25,3 +25,4 @@
 - 2025-01-20: Resolve minor CORS credentials preflight issue
 - 2025-01-21: Update API documentation endpoint with OpenAPI schema
 - 2025-01-21: Dockerize API using Node-alpine base image
+- 2025-01-28: Dockerize API using Node-alpine base image
