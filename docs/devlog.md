@@ -27,3 +27,4 @@
 - 2025-01-21: Dockerize API using Node-alpine base image
 - 2025-01-28: Dockerize API using Node-alpine base image
 - 2025-01-31: Write integration tests for auth routes
+- 2025-02-12: Build user login and registration controller
