@@ -32,3 +32,4 @@
 - 2025-02-24: Implement shipment creation route and controller
 - 2025-02-25: Write unit tests for shipment controllers
 - 2025-02-28: Optimize database mock queries and indices
+- 2025-03-03: Create request logger and performance timer middleware
