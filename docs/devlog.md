@@ -35,3 +35,4 @@
 - 2025-03-03: Create request logger and performance timer middleware
 - 2025-03-04: Resolve minor CORS credentials preflight issue
 - 2025-03-10: Add JWT token signing and verification middleware
+- 2025-03-14: Implement request rate-limiter middleware
