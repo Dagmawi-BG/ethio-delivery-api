@@ -36,3 +36,4 @@
 - 2025-03-04: Resolve minor CORS credentials preflight issue
 - 2025-03-10: Add JWT token signing and verification middleware
 - 2025-03-14: Implement request rate-limiter middleware
+- 2025-03-14: Setup docker-compose with PostgreSQL service
