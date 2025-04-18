@@ -41,3 +41,4 @@
 - 2025-03-25: Setup TypeScript Node project with tsconfig and package.json
 - 2025-04-01: Write unit tests for shipment controllers
 - 2025-04-16: Add API health check route and response tests
+- 2025-04-18: Implement request rate-limiter middleware
