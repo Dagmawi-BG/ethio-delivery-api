@@ -46,3 +46,4 @@
 - 2025-04-23: Resolve minor CORS credentials preflight issue
 - 2025-04-24: Create database connection utility and mock models
 - 2025-04-27: Setup TypeScript Node project with tsconfig and package.json
+- 2025-04-27: Build centralized error handling class and middleware
