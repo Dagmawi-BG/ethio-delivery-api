@@ -49,3 +49,4 @@
 - 2025-04-27: Build centralized error handling class and middleware
 - 2025-04-28: Implement request rate-limiter middleware
 - 2025-04-30: Add JWT token signing and verification middleware
+- 2025-05-13: Create request logger and performance timer middleware
