@@ -55,3 +55,4 @@
 - 2025-05-15: Initialize Express server with initial routes
 - 2025-05-25: Implement shipment creation route and controller
 - 2025-05-29: Update API documentation endpoint with OpenAPI schema
+- 2025-05-31: Setup TypeScript Node project with tsconfig and package.json
