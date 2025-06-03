@@ -56,3 +56,4 @@
 - 2025-05-25: Implement shipment creation route and controller
 - 2025-05-29: Update API documentation endpoint with OpenAPI schema
 - 2025-05-31: Setup TypeScript Node project with tsconfig and package.json
+- 2025-06-03: Add validation middleware using express-validator
