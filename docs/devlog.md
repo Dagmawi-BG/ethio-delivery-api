@@ -58,3 +58,4 @@
 - 2025-05-31: Setup TypeScript Node project with tsconfig and package.json
 - 2025-06-03: Add validation middleware using express-validator
 - 2025-06-04: Create request logger and performance timer middleware
+- 2025-06-10: Build centralized error handling class and middleware
