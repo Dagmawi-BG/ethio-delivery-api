@@ -66,3 +66,4 @@
 - 2025-06-20: Update API documentation endpoint with OpenAPI schema
 - 2025-06-21: Fix JWT secret handling in config
 - 2025-06-30: Optimize database mock queries and indices
+- 2025-06-30: Implement request rate-limiter middleware
