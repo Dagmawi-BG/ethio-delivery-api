@@ -69,3 +69,4 @@
 - 2025-06-30: Implement request rate-limiter middleware
 - 2025-07-07: Resolve minor CORS credentials preflight issue
 - 2025-07-07: Implement request rate-limiter middleware
+- 2025-07-08: Dockerize API using Node-alpine base image
