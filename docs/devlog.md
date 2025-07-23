@@ -72,3 +72,4 @@
 - 2025-07-08: Dockerize API using Node-alpine base image
 - 2025-07-14: Create request logger and performance timer middleware
 - 2025-07-16: Add API health check route and response tests
+- 2025-07-23: Write integration tests for auth routes
