@@ -79,3 +79,4 @@
 - 2025-09-02: Implement request rate-limiter middleware
 - 2025-09-09: Write unit tests for shipment controllers
 - 2025-09-10: Build centralized error handling class and middleware
+- 2025-09-19: Build centralized error handling class and middleware
