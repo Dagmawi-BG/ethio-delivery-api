@@ -82,3 +82,4 @@
 - 2025-09-19: Build centralized error handling class and middleware
 - 2025-09-22: Resolve minor CORS credentials preflight issue
 - 2025-09-26: Fix JWT secret handling in config
+- 2025-10-02: Implement shipment creation route and controller
