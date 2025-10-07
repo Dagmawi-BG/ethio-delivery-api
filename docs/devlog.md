@@ -83,3 +83,4 @@
 - 2025-09-22: Resolve minor CORS credentials preflight issue
 - 2025-09-26: Fix JWT secret handling in config
 - 2025-10-02: Implement shipment creation route and controller
+- 2025-10-07: Add validation middleware using express-validator
