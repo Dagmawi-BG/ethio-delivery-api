@@ -84,3 +84,4 @@
 - 2025-09-26: Fix JWT secret handling in config
 - 2025-10-02: Implement shipment creation route and controller
 - 2025-10-07: Add validation middleware using express-validator
+- 2025-10-08: Write unit tests for shipment controllers
