@@ -86,3 +86,4 @@
 - 2025-10-07: Add validation middleware using express-validator
 - 2025-10-08: Write unit tests for shipment controllers
 - 2025-10-09: Dockerize API using Node-alpine base image
+- 2025-10-11: Dockerize API using Node-alpine base image
