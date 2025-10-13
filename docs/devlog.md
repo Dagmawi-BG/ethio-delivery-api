@@ -87,3 +87,4 @@
 - 2025-10-08: Write unit tests for shipment controllers
 - 2025-10-09: Dockerize API using Node-alpine base image
 - 2025-10-11: Dockerize API using Node-alpine base image
+- 2025-10-13: Add JWT token signing and verification middleware
