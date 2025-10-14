@@ -89,3 +89,4 @@
 - 2025-10-11: Dockerize API using Node-alpine base image
 - 2025-10-13: Add JWT token signing and verification middleware
 - 2025-10-14: Fix JWT secret handling in config
+- 2025-10-14: Build user login and registration controller
