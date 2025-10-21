@@ -92,3 +92,4 @@
 - 2025-10-14: Build user login and registration controller
 - 2025-10-14: Add shipment status updates and history tracking
 - 2025-10-20: Build user login and registration controller
+- 2025-10-21: Setup docker-compose with PostgreSQL service
