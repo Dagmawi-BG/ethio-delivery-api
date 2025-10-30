@@ -94,3 +94,4 @@
 - 2025-10-20: Build user login and registration controller
 - 2025-10-21: Setup docker-compose with PostgreSQL service
 - 2025-10-30: Add JWT token signing and verification middleware
+- 2025-10-30: Dockerize API using Node-alpine base image
