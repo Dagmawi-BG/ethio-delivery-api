@@ -96,3 +96,4 @@
 - 2025-10-30: Add JWT token signing and verification middleware
 - 2025-10-30: Dockerize API using Node-alpine base image
 - 2025-11-04: Add JWT token signing and verification middleware
+- 2025-11-17: Setup TypeScript Node project with tsconfig and package.json
