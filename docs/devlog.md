@@ -99,3 +99,4 @@
 - 2025-11-17: Setup TypeScript Node project with tsconfig and package.json
 - 2025-12-17: Write integration tests for auth routes
 - 2025-12-26: Add API health check route and response tests
+- 2026-01-07: Build user login and registration controller
