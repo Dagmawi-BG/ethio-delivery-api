@@ -104,3 +104,4 @@
 - 2026-01-18: Optimize database mock queries and indices
 - 2026-01-29: Build user login and registration controller
 - 2026-02-02: Implement shipment creation route and controller
+- 2026-02-09: Fix JWT secret handling in config
