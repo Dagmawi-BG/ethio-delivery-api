@@ -106,3 +106,4 @@
 - 2026-02-02: Implement shipment creation route and controller
 - 2026-02-09: Fix JWT secret handling in config
 - 2026-02-09: Fix JWT secret handling in config
+- 2026-02-16: Create database connection utility and mock models
