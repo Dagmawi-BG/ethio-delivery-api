@@ -108,3 +108,4 @@
 - 2026-02-09: Fix JWT secret handling in config
 - 2026-02-16: Create database connection utility and mock models
 - 2026-02-21: Add validation middleware using express-validator
+- 2026-02-21: Add validation middleware using express-validator
