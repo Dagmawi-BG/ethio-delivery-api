@@ -109,3 +109,4 @@
 - 2026-02-16: Create database connection utility and mock models
 - 2026-02-21: Add validation middleware using express-validator
 - 2026-02-21: Add validation middleware using express-validator
+- 2026-02-24: Setup docker-compose with PostgreSQL service
