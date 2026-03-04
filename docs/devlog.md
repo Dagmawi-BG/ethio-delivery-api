@@ -110,3 +110,4 @@
 - 2026-02-21: Add validation middleware using express-validator
 - 2026-02-21: Add validation middleware using express-validator
 - 2026-02-24: Setup docker-compose with PostgreSQL service
+- 2026-03-04: Add validation middleware using express-validator
