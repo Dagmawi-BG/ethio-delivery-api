@@ -117,3 +117,4 @@
 - 2026-03-13: Create database connection utility and mock models
 - 2026-03-18: Optimize database mock queries and indices
 - 2026-03-19: Update API documentation endpoint with OpenAPI schema
+- 2026-03-27: Fix JWT secret handling in config
