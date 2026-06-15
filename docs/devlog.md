@@ -124,3 +124,4 @@
 - 2026-05-20: Add API health check route and response tests
 - 2026-05-22: Resolve minor CORS credentials preflight issue
 - 2026-06-11: Setup TypeScript Node project with tsconfig and package.json
+- 2026-06-15: Implement shipment creation route and controller
